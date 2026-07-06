@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ember & Oak | Fine Dining</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                Ember<span>&</span>Oak
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reservation">Reservations</a></li>
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+            <a href="#" class="btn-nav">Reserve a Table</a>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero reveal" id="hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>An Unforgettable Culinary Journey</h1>
+            <div class="gold-line"></div>
+
+            <p>
+                Every plate tells a story crafted with passion,
+                elegance, and unforgettable flavors.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#reservation" class="primary-btn">
+                    Reserve Table
+                </a>
+
+                <a href="#menu" class="secondary-btn">
+                    Explore Menu
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="about reveal" id="about">
+
+        <div class="about-image">
+
+            <img src="assets/images/chef.jpg" alt="Chef">
+
+        </div>
+
+        <div class="about-text">
+
+            <span class="subtitle">
+                ABOUT US
+            </span>
+
+            <h2>Our Story</h2>
+
+            <div class="gold-line"></div>
+
+
+            <p>
+
+                Ember & Oak was born from a passion for exceptional cuisine
+                and unforgettable dining experiences. Every ingredient is
+                carefully selected, every dish is thoughtfully crafted,
+                and every guest is welcomed like family.
+
+            </p>
+
+            <div class="features">
+
+                <div class="feature">
+                    ⭐ Michelin Inspired Cuisine
+                </div>
+
+                <div class="feature">
+                    🥩 Locally Sourced Ingredients
+                </div>
+
+                <div class="feature">
+                    🍷 Premium Wine Collection
+                </div>
+
+            </div>
+
+
+            <div class="stats">
+
+                <div>
+
+                    <h3>10+</h3>
+
+                    <p>Years of Excellence</p>
+
+            </div>
+
+            <div>
+
+                <h3>25</h3>
+
+                <p>International Awards</p>
+
+            </div>
+
+            <div>
+
+                <h3>15K+</h3>
+
+                <p>Happy Guests</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MENU ================= -->
+
+    <section class="menu reveal" id="menu">
+
+        <span class="subtitle">
+            OUR MENU
+        </span>
+
+        <h2>Signature Dishes</h2>
+
+        <div class="gold-line"></div>
+
+        <div class="menu-grid">
+
+            <div class="dish-card">
+
+                <img src="assets/images/steak.jpg" alt="Prime Rib Steak">
+
+                <h3>Prime Rib Steak</h3>
+
+                <p>
+                    Grass-fed beef served with roasted vegetables
+                    and herb butter.
+                </p>
+
+                <div class="rating">
+
+                    ★★★★★
+
+                </div>
+
+                <div class="price-row">
+
+                    <span>$38</span>
+
+                    <button>
+
+                        →
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="dish-card">
+
+                <img src="assets/images/pasta.jpg" alt="Truffle Pasta">
+
+                <h3>Truffle Pasta</h3>
+
+                <p>
+                    Handmade pasta finished with black truffle,
+                    parmesan, and fresh herbs.
+                </p>
+
+                <div class="rating">
+
+                    ★★★★★
+
+                </div>
+
+                <div class="price-row">
+
+                    <span>$24</span>
+
+                    <button>
+
+                        →
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="dish-card">
+
+                <img src="assets/images/salmon.jpg" alt="Atlantic Salmon">
+
+                <h3>Atlantic Salmon</h3>
+
+                <p>
+                    Pan-seared Atlantic salmon served with lemon
+                    butter sauce and asparagus.
+                </p>
+
+                <div class="rating">
+
+                    ★★★★★
+
+                </div>
+
+                <div class="price-row">
+
+                    <span>$32</span>
+
+                    <button>
+
+                        →
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="why-us">
+
+        <div class="section-title">
+
+            <span class="subtitle">
+                WHY CHOOSE US
+            </span>
+
+            <h2>Why Choose Ember & Oak</h2>
+
+            <div class="gold-line"></div>
+
+            <p>
+                Every detail is carefully crafted to create an unforgettable
+                dining experience.
+            </p>
+
+        </div>
+
+        <div class="why-grid">
+
+            <div class="why-card">
+
+                <div class="icon">
+                    <i class="fa-solid fa-wine-glass"></i>
+                </div>
+
+                <h3>Premium Wines</h3>
+
+                <p>
+                    Carefully selected wines from renowned vineyards around the world.
+                </p>
+
+            </div>
+
+            <div class="why-card">
+
+                <div class="icon">
+                    <i class="fa-solid fa-seedling"></i>
+                </div>
+
+                <h3>Fresh Ingredients</h3>
+
+                <p>
+                    Locally sourced produce delivered fresh every single day.
+                </p>
+
+            </div>
+
+            <div class="why-card">
+
+                <div class="icon">
+                    <i class="fa-solid fa-kitchen-set"></i>
+                </div>
+
+                <h3>Expert Chefs</h3>
+
+                <p>
+                    Award-winning chefs bringing decades of culinary expertise.
+                </p>
+
+            </div>
+
+            <div class="why-card">
+
+                <div class="icon">
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <h3>Michelin Inspired</h3>
+
+                <p>
+                    Elegant presentation and unforgettable flavors in every dish.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<!--==========================
+        GALLERY
+===========================-->
+
+    <section id="gallery" class="gallery reveal">
+
+        <span class="subtitle">
+            OUR GALLERY
+        </span>
+
+        <h2>Discover Ember & Oak</h2>
+
+        <div class="gold-line"></div>
+
+        <p class="gallery-text">
+            A glimpse into our passion for unforgettable dining,
+            handcrafted cuisine, and elegant interiors.
+        </p>
+
+        <div class="gallery-hero">
+
+            <img src="assets/images/gallery-hero.jpg" alt="">
+
+            <div class="gallery-overlay">
+
+               
+
+            </div>
+
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-card">
+
+                <img src="assets/images/gallery1.jpg">
+
+             
+
+            </div>
+
+            <div class="gallery-card">
+
+                <img src="assets/images/gallery2.jpg">
+
+
+            </div>
+
+            <div class="gallery-card">
+
+                <img src="assets/images/gallery3.jpg">
+
+              
+
+            </div>
+
+            <div class="gallery-card">
+
+                <img src="assets/images/gallery4.jpg">
+
+            
+
+            </div>
+
+            <div class="gallery-card">
+
+                <img src="assets/images/gallery5.jpg">
+
+             
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Lightbox -->
+
+    <div class="lightbox">
+
+        <span class="close-lightbox">&times;</span>
+
+        <img class="lightbox-img">
+
+    </div>
+
+
+<!--==========================
+      TESTIMONIALS
+===========================-->
+
+    <section class="testimonials reveal" id="testimonials">
+
+        <span class="subtitle">
+            TESTIMONIALS
+        </span>
+
+        <h2>What Our Guests Say</h2>
+
+        <div class="gold-line"></div>
+
+        <p class="testimonial-intro">
+            Every memorable meal begins with exceptional service,
+            unforgettable flavors, and lasting impressions.
+        </p>
+
+        <div class="testimonial-container">
+
+            <button class="slider-btn prev">&#10094;</button>   
+
+            <div class="testimonial-slider">
+
+                <div class="testimonial-card active">
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <p>
+
+                        "An unforgettable dining experience.
+                        Every dish was beautifully presented and
+                        the service was impeccable."
+
+                    </p>
+
+                    <div class="customer">
+
+                        <img src="assets/images/customer1.jpg">
+
+                        <div>
+
+                            <h4>Sarah Johnson</h4>
+
+                            <span>Food Critic</span>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            
+
+                <div class="testimonial-card">
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <p>
+
+                        "Without question one of the finest
+                        restaurants we've visited this year."
+
+                    </p>
+
+                    <div class="customer">
+
+                        <img src="assets/images/customer2.jpg">
+
+                        <div>
+
+                            <h4>Michael Chen</h4>
+
+                            <span>Business Executive</span>
+
+                        </div>
+                    </div>
+
+                </div>
+          
+
+            
+
+                <div class="testimonial-card">
+
+                    <div class="stars">
+                        ★★★★★
+                    </div>
+
+                    <p>
+
+                        "The atmosphere alone is worth visiting.
+                        Incredible food and amazing staff."
+
+                    </p>
+
+                    <div class="customer">
+
+                        <img src="assets/images/customer3.jpg">
+
+                        <div>
+
+                            <h4>Emma Wilson</h4>
+
+                            <span>Travel Blogger</span>
+
+                        </div>
+                    </div>
+
+                </div>
+                
+            </div>
+            <button class="slider-btn next">&#10095;</button>
+
+        </div>
+        <div class="slider-dots">
+
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+
+        </div>
+
+    </section>
+
+<!--==========================
+      RESERVATION
+===========================-->
+
+    <section id="reservation" class="reservation reveal">
+
+        <div class="reservation-image">
+
+            <img src="assets/images/reservation.jpg" alt="Restaurant Interior">
+
+        </div>
+
+        <div class="reservation-content">
+
+            <span class="subtitle">
+                RESERVATIONS
+            </span>
+
+            <h2>Reserve Your Table</h2>
+
+            <div class="gold-line"></div>
+
+            <p>
+                Book your table and experience an unforgettable evening at Ember & Oak.
+            </p>
+
+            <form class="reservation-form" id="reservationForm">
+
+                <div class="input-group">
+
+                    <input type="text" id="name" required>
+
+                    <label for="name">Full Name</label>
+
+                </div>
+
+                <div class="input-group">
+
+                    <input type="email" id="email" required>
+
+                    <label for="email">Email Address</label>
+
+                </div>
+
+                <div class="input-group">
+
+                    <input type="tel" id="phone" required>
+
+                    <label for="phone">Phone Number</label>
+
+                </div>
+
+                <div class="input-group">
+
+                    <input type="date" id="date" required>
+
+                    <label for="date">Reservation Date</label>
+
+                </div>
+
+                <div class="input-group">
+
+                    <input type="time" id="time" required>
+
+                    <label for="time">Reservation Time</label>
+
+                </div>
+
+                <div class="input-group">
+
+                    <select id="guests" required>
+
+                        <option value=""></option>
+                        <option>1 Guest</option>
+                        <option>2 Guests</option>
+                        <option>3 Guests</option>
+                        <option>4 Guests</option>
+                        <option>5 Guests</option>
+                        <option>6+ Guests</option>
+
+                    </select>
+
+                    <label for="guests">Guests</label>
+
+                </div>
+
+                <button type="submit">
+
+                    Reserve Your Table
+
+                </button>
+
+            </form>
+
+            <div class="success-popup">
+
+                ✓ Reservation Request Sent
+
+            </div>
+
+        </div>
+
+    </section>
+
+<!--==========================
+        FOOTER
+===========================-->
+
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div class="footer-about">
+
+                <h2>Ember<span>&</span>Oak</h2>
+
+                <p>
+
+                    Every meal is crafted with passion, elegance,
+                    and unforgettable hospitality. Experience luxury
+                    dining in every bite.
+
+                </p>
+
+                <div class="social-icons">
+
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="#home">Home</a>
+
+                <a href="#about">About</a>
+
+                <a href="#menu">Menu</a>
+
+                <a href="#gallery">Gallery</a>
+
+                <a href="#reservation">Reservations</a>
+
+            </div>
+
+            <div class="footer-contact">
+
+                <h3>Contact</h3>
+
+                <p>📍 125 Luxury Avenue</p>
+
+                <p>New York, NY</p>
+
+                <p>☎ +1 (555) 123-4567</p>
+
+                <p>✉ hello@emberoak.com</p>
+
+            </div>
+
+            <div class="footer-hours">
+
+                <h3>Opening Hours</h3>
+
+                <p>Monday - Friday</p>
+
+                <span>5:00 PM – 11:00 PM</span>
+
+                <p>Saturday - Sunday</p>
+
+                <span>12:00 PM – 11:00 PM</span>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            © 2026 Ember & Oak • Crafted with passion.
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
